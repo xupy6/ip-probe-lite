@@ -2,8 +2,6 @@
 
 一条链接，一次访问，一份清楚的来源报告：IP、归属地、设备与网络概况。
 
-**在线演示：<https://ip-lite.xupy.top>**（示例域名，部署时替换为你自己的）
-
 <p>
   <img alt="FastAPI" src="https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square">
   <img alt="SQLite" src="https://img.shields.io/badge/Store-SQLite-003B57?style=flat-square">
